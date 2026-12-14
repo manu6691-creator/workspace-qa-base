@@ -32,3 +32,4 @@ Un manual funcional en markdown: Propósito · Roles · Flujos · Reglas/estados
 - Escribe para personas, no para máquinas: claro y sin jerga innecesaria.
 - Marca lo que **no** pudiste verificar; no lo presentes como cierto.
 - Si contradice otra fuente, señálalo en lugar de "corregir" por tu cuenta.
+- Lo que aprendas del funcionamiento es **verdad del producto**: va a `fuentes-verdad/`, no a `referencias/` (`referencias/aprendizajes.md`).
