@@ -13,7 +13,7 @@ Revisar un requerimiento o un caso existente y detectar huecos, ambigüedades e 
 
 ## Pasos
 1. Compara el requerimiento/caso contra las fuentes de verdad.
-2. Busca: criterios faltantes, resultados esperados vagos, datos no definidos, roles no cubiertos.
+2. Busca: criterios faltantes, resultados esperados vagos, datos no definidos, roles no cubiertos, **bordes/límites sin definir** (`referencias/diseno-de-casos.md`) e **impacto en lo existente o en piezas compartidas** (`referencias/impacto-y-regresion.md`).
 3. Clasifica cada hallazgo por **severidad**: bloqueante / mayor / menor.
 4. Propón la **pregunta o corrección** concreta para cada hallazgo.
 
