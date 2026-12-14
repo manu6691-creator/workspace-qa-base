@@ -39,7 +39,7 @@ Si usás otra herramienta, borrá esa carpeta: la base funciona igual.
 1. `/entender` un requerimiento (o la doc funcional).
 2. `/auditar` para detectar huecos.
 3. `/generar-casos` desde los criterios de aceptación.
-4. `/ambientar` y `/preparar-ejecucion`.
+4. La primera vez, `/instalar-qa`; después `/ambientar` y `/preparar-ejecucion`.
 5. Ejecutá los casos con `/ejecutar-casos` (Playwright para flujos web) y luego `/resumen-ejecucion`.
 6. Por cada fallo, `/bug`.
 7. Si se despliega, `/post-produccion`.
