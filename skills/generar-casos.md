@@ -17,6 +17,7 @@ Derivar casos de prueba claros y verificables desde los criterios de aceptación
 3. Define **resultado esperado** verificable (valor o estado observable).
 4. Asigna **prioridad** (alta/media/baja) y **precondiciones/datos**.
 5. Marca **trazabilidad** al criterio/regla de origen.
+6. Genera o exporta la matriz de casos en formato Excel estructurado (utilizando el script modelo `plantillas/generar_excel.py` para dejar listos los pasos y estados antes de la ejecución).
 
 ## Preguntas guía
 - ¿Qué pasa con datos vacíos, inválidos o extremos?
