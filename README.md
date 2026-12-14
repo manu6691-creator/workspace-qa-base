@@ -1,26 +1,24 @@
 # workspace-qa-base
 
-Esqueleto base para que un **QA** pruebe distintos tipos de cosas con ayuda de **IA local**. No está atado a una aplicación, herramienta ni empresa: cada QA lo personaliza.
+Esqueleto base para que un **QA** pruebe distintos tipos de cosas con ayuda de **IA agéntica estilo "Free & Light"**. No está atado a una aplicación, herramienta ni empresa: cada QA lo personaliza.
 
 ## Para quién es esto
 
 Pensado para **QAs que todavía no se animaron al mundo de la IA** porque no pueden pagar una
-licencia de herramientas como Claude Code. Con esta base, corriendo **100% local y gratis**,
-puedes:
+licencia de herramientas como Claude Code. Con esta base, usando **modelos gratuitos en la nube (como `google/gemini-flash-lite-latest`, o `google/gemma-4-31b` como respaldo con alta cuota gratuita)** o IA local, y corriendo las herramientas en tu PC, puedes:
 
 - Aprender el flujo profesional de QA asistido por IA (entender, diseñar, ejecutar, documentar).
-- Probar aplicaciones reales con un navegador automatizado.
+- Probar aplicaciones reales con un navegador automatizado (Playwright MCP).
 - Usarlo como apoyo para **freelance con empresas pequeñas**, sin costos de licencia.
 
-La idea no es competir con los modelos pagados, sino **bajar la barrera de entrada** y que
-entiendas este mundo. Cuando lo domines, pasar a una herramienta paga es solo cambiar el motor.
+La idea es ofrecer una experiencia **rápida y gratuita en cualquier PC**, sin necesidad de GPU dedicada.
 
 ## Principios
 
 - **Pocas skills, genéricas.** Lo importante son las acciones, no las integraciones con una herramienta concreta.
-- **Fuentes de verdad vacías.** Vienen como plantillas; se llenan con la documentación real. Pueden incluir **documentación funcional** (manuales, specs, criterios de aceptación, requerimientos).
-- **IA local, sin nube.** Pensado para OpenCode + Ollama. Nada de dependencias externas obligatorias.
-- **No técnico.** Se habla de "tu ambiente", "tu gestor de casos", "tu tracker". Cada equipo usa lo que tenga.
+- **Fuentes de verdad vacías.** Vienen como plantillas; se llenan con la documentación real.
+- **Enfoque Free & Light.** Prioriza modelos gratuitos en la nube (Google AI Studio, OpenCode Free) para un razonamiento rápido, manteniendo el control y las herramientas (Playwright) en local. Ollama queda como opción offline.
+- **No técnico.** Se habla de "tu ambiente", "tu gestor de casos", "tu tracker".
 - **Verificable.** Cada salida tiene plantilla y trazabilidad.
 
 ## Estructura
@@ -28,7 +26,9 @@ entiendas este mundo. Cuando lo domines, pasar a una herramienta paga es solo ca
 ```
 workspace-qa-base/
 ├── AGENTS.md                 # rol y reglas de la IA local
-├── INSTALACION-WINDOWS.md    # paso a paso: Ollama, Qwen, Orca, MCP, Playwright
+├── INSTALACION-WINDOWS.md    # paso a paso en Windows: Ollama, Qwen, Orca, MCP, Playwright
+├── INSTALACION-MAC.md        # lo mismo en macOS (Homebrew, app de Ollama, zsh)
+├── INSTALACION-LINUX.md      # lo mismo en Linux (nvm/apt, servicio de Ollama, bash)
 ├── GUIA-PERSONALIZACION.md   # cómo dejar la base lista para tu equipo
 ├── opencode.json             # MCP de Playwright (navegador)
 ├── fuentes-verdad/           # plantillas VACÍAS (se personalizan)
@@ -47,8 +47,9 @@ workspace-qa-base/
 
 ## Cómo empezar
 
-> **¿Partes de cero en Windows?** Sigue primero `INSTALACION-WINDOWS.md`: instala Node.js, Ollama,
-> los dos modelos Qwen (texto y visión), Orca, Playwright y el MCP, y hace una prueba real.
+> **¿Partes de cero?** Elige tu guía según el sistema: `INSTALACION-WINDOWS.md` (verificada),
+> `INSTALACION-MAC.md` o `INSTALACION-LINUX.md` (guías básicas). Cada una instala lo necesario
+> para el enfoque **Free & Light** o **Local**, y termina con una prueba real.
 
 1. **Leer** `GUIA-PERSONALIZACION.md`.
 2. **Personalizar fuentes de verdad.** Completa `fuentes-verdad/*.md` y/o copia tu documentación funcional en `fuentes-verdad/documentacion-funcional/`.

@@ -1,20 +1,47 @@
-# Instalación paso a paso en Windows
+# Instalación paso a paso en Windows (Verificada)
 
-Guía completa para dejar funcionando este workspace de QA con **IA local** en una PC con
-Windows, **sin pagar licencias**. Al terminar vas a poder conversar con un agente de IA que
-lee tus archivos, ejecuta pruebas web en un navegador real y te ayuda a entender, generar casos,
-ejecutar y documentar.
-
-> Enfoque: un QA que nunca usó IA para probar puede empezar aquí. No necesitas experiencia en
-> programación, solo seguir los pasos con calma.
+Guía completa para dejar funcionando este workspace de QA agéntico con un enfoque **Free & Light** (modelos en la nube rápidos y gratuitos) o **IA local** en una PC con Windows.
 
 ## Qué vas a lograr
 
-- Un **modelo de IA** corriendo en tu propia PC (Ollama).
-- Dos modelos Qwen: uno de **texto** (razonamiento) y uno de **visión** (lee imágenes/capturas).
-- Un **agente** (Orca, u OpenCode como alternativa) que conversa contigo y usa tus archivos.
-- El **MCP de Playwright** para que el agente maneje un navegador (abrir, hacer clic, capturas).
-- El **workspace de QA** (`workspace-qa-base`) con skills, plantillas y referencias listas.
+- Un entorno de QA agéntico estilo Claude Code pero 100% gratuito.
+- Un **cerebro** potente (`google/gemini-flash-lite-latest` vía API gratuita, `google/gemma-4-31b` como respaldo con alta cuota gratuita, o Qwen vía Ollama local).
+- Un **agente** (Orca u OpenCode) que maneja tus herramientas.
+- El **MCP de Playwright** para ejecutar pruebas en un navegador real en tu PC.
+
+## Paso 1 — Configurar el Cerebro (Recomendado: Google AI Studio)
+
+Para que el sistema sea rápido en cualquier PC (incluso sin GPU):
+
+1. Ve a [Google AI Studio](https://aistudio.google.com/).
+2. Crea una **API Key** gratuita.
+3. Agrégala a tus variables de entorno de Windows como `GOOGLE_GENERATIVE_AI_API_KEY`.
+4. En tu agente (Orca/OpenCode), selecciona un modelo como `google/gemini-flash-lite-latest` (o `google/gemma-4-31b` como respaldo).
+
+### Opción Secundaria: Ollama (Offline / Privacidad total)
+
+Si prefieres correr todo en tu PC:
+1. Descarga e instala **Ollama**.
+2. Ejecuta: `ollama pull qwen2.5:7b` y `ollama pull qwen2.5vl:3b`.
+
+## Paso 2 — Instalar Node.js y Playwright
+
+1. Instala **Node.js LTS**.
+2. Abre PowerShell y prepara el navegador local:
+```powershell
+npm install -g @playwright/mcp
+npx playwright install chromium
+```
+
+## Paso 3 — Instalar el Agente
+
+- **Orca:** Descárgalo e instálalo. Configura el servidor MCP apuntando a `npx -y @playwright/mcp@latest`.
+- **OpenCode:** `npm install -g opencode-ai`. Usa el `opencode.json` de la raíz.
+
+---
+
+*(Sigue el resto de la guía original para personalización y uso)*
+
 
 ## Cómo encaja todo (arquitectura)
 

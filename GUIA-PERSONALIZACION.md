@@ -1,9 +1,20 @@
 # Guía de personalización
 
-> Si partes de cero en Windows (sin Node.js, Ollama ni agente instalado), empieza por
-> `INSTALACION-WINDOWS.md` y vuelve aquí cuando tengas todo funcionando.
+> Si partes de cero (sin Node.js, API Keys o agente instalado), empieza por la guía de tu sistema —
+> `INSTALACION-WINDOWS.md`, `INSTALACION-MAC.md` (básica) o `INSTALACION-LINUX.md` (básica) — y
+> vuelve aquí cuando tengas todo funcionando.
 
-Esta base viene **vacía a propósito**. Sigue estos pasos para dejarla lista para tu equipo. No hace falta ser técnico.
+Esta base viene **vacía a propósito**. Sigue estos pasos para dejarla lista para tu equipo.
+
+## 0. Configurar el "Cerebro" (Enfoque Free & Light)
+
+Para que el entorno sea rápido y gratuito sin depender de tu GPU:
+
+1.  **Google AI Studio:** Obtén una API Key gratuita en [Google AI Studio](https://aistudio.google.com/).
+2.  **Variable de Entorno:** Guarda tu clave en la variable `GOOGLE_GENERATIVE_AI_API_KEY`.
+3.  **Configura tu agente:** Elige un modelo ligero como `google/gemini-flash-lite-latest` (o `google/gemma-4-31b` como respaldo con alta cuota gratuita).
+
+Si prefieres privacidad total, usa **Ollama** con los modelos Qwen sugeridos en las guías de instalación.
 
 ## 1. Completar las fuentes de verdad
 
