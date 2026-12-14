@@ -23,6 +23,7 @@ workspace-qa-base/
 │   ├── convenciones.md       # severidades, prioridades, estados, IDs
 │   └── documentacion-funcional/   # manuales/specs = fuente de verdad
 ├── referencias/              # reglas de trabajo transversales
+├── dominios/                 # (opcional) contexto por área/módulo
 ├── skills/                   # 14 acciones genéricas
 ├── plantillas/               # 7 formatos reutilizables
 ├── playwright/               # (opcional) ejecución web automatizada
@@ -43,8 +44,8 @@ workspace-qa-base/
 
 `opencode.json` define un servidor MCP `playwright`. Al abrir esta carpeta en OpenCode, la IA puede **navegar y ejecutar los casos** (navegar, snapshot, clic, escribir, captura) leyendo `trabajo/casos/`.
 
-- Tras editar `opencode.json`, **reiniciá OpenCode** para que cargue el MCP.
-- Para regresión repetible también podés usar `playwright/` con `npx playwright test`.
+- Tras editar `opencode.json`, **reinicia OpenCode** para que cargue el MCP.
+- Para regresión repetible también puedes usar `playwright/` con `npx playwright test`.
 
 ## Skills incluidas
 
@@ -76,6 +77,8 @@ Reglas transversales (tool‑agnósticas) que complementan las skills. No son fu
 | `validacion-con-equipo` | Cómo plantear dudas y elegir canal |
 | `contexto-ambiente` | Dónde/versión por requerimiento y línea "Dónde" |
 | `aprendizajes` | Registrar y reutilizar lo aprendido |
+
+Opcional: `dominios/` guarda contexto por área/módulo si tu producto es grande (ver `dominios/README.md`).
 
 ## Plantillas incluidas
 
