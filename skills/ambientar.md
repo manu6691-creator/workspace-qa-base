@@ -18,6 +18,7 @@ Dejar el **entorno y los datos de prueba** listos para ejecutar, sin depender de
 3. Define qué datos hay que **crear, cargar o reutilizar**.
 4. Arma el checklist y marca cada punto como listo/pendiente.
 5. Señala bloqueos (accesos faltantes, ambiente caído, datos inexistentes).
+6. Registrá o actualizá el **contexto de ambiente** (ambiente, versión, datos/roles) en `trabajo/contexto-ambiente.<REQ>.md` (`referencias/contexto-ambiente.md`).
 
 ## Preguntas guía
 - ¿El ambiente es el correcto para estos casos?
