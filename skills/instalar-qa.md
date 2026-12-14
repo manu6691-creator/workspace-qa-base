@@ -18,17 +18,17 @@ proyecto dice que se instala y lo ejecuta paso a paso.
 - `plantillas/checklist-ambiente.md` (para registrar el resultado).
 
 ## Pasos
-1. Localizá y leé la **documentación de instalación** del proyecto. Si no existe,
-   pedila o marcala como **supuesto**; no improvises un stack.
-2. Extraé los **requisitos previos** (versiones, dependencias, servicios,
+1. Localiza y lee la **documentación de instalación** del proyecto. Si no existe,
+   pídela o márcala como **supuesto**; no improvises un stack.
+2. Extrae los **requisitos previos** (versiones, dependencias, servicios,
    variables) tal como los documenta el proyecto.
-3. Verificá qué ya está instalado en "tu ambiente" y qué falta.
-4. Seguí los pasos **en el orden documentado**, sin saltear avisos ni versiones fijadas.
-5. Configurá variables y credenciales vía el **gestor de credenciales** o variables
+3. Verifica qué ya está instalado en "tu ambiente" y qué falta.
+4. Sigue los pasos **en el orden documentado**, sin saltar avisos ni versiones fijadas.
+5. Configura variables y credenciales vía el **gestor de credenciales** o variables
    de entorno; nunca las escribas en el repositorio.
-6. Verificá con el **chequeo que indique la documentación** (smoke test, health
-   check, comando de arranque). Si no hay, proponé uno mínimo y marcalo como supuesto.
-7. Registrá el resultado en el checklist: hecho / pendiente / bloqueo, con nota
+6. Verifica con el **chequeo que indique la documentación** (smoke test, health
+   check, comando de arranque). Si no hay, propón uno mínimo y márcalo como supuesto.
+7. Registra el resultado en el checklist: hecho / pendiente / bloqueo, con nota
    de desvíos y supuestos.
 
 ## Preguntas guía
@@ -44,7 +44,7 @@ proyecto dice que se instala y lo ejecuta paso a paso.
 
 ## Reglas
 - La **documentación del proyecto es la verdad**: no inventes pasos, versiones ni dependencias.
-- Si la documentación está incompleta o desactualizada, marcalo como **supuesto** y pedí confirmación.
+- Si la documentación está incompleta o desactualizada, márcala como **supuesto** y pide confirmación.
 - Nada de secretos en el repositorio: solo referencias al gestor de credenciales.
 - No instales ni ejecutes acciones destructivas sin avisar.
-- Si un paso falla, documentá el error y el punto exacto; no ocultes el fallo.
+- Si un paso falla, documenta el error y el punto exacto; no ocultes el fallo.
