@@ -1,5 +1,8 @@
 # Guía de personalización
 
+> Si partes de cero en Windows (sin Node.js, Ollama ni agente instalado), empieza por
+> `INSTALACION-WINDOWS.md` y vuelve aquí cuando tengas todo funcionando.
+
 Esta base viene **vacía a propósito**. Sigue estos pasos para dejarla lista para tu equipo. No hace falta ser técnico.
 
 ## 1. Completar las fuentes de verdad
