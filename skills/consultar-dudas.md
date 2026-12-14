@@ -16,14 +16,14 @@ a ciegas**. Cierra el hueco entre "detecté que falta algo" y "lo resolví con q
 - `referencias/validacion-con-equipo.md`.
 
 ## Pasos
-1. **Filtrá**: descartá lo que ya está en `fuentes-verdad/`; queda solo lo realmente abierto.
-2. Por cada duda, definí **qué falta decidir** y **quién** puede decidirlo (rol/persona).
-3. Elegí el **camino**: tracker (debe quedar registro) o mensaje directo (respuesta rápida).
-   Dejá escrito el motivo.
-4. Redactá la consulta siguiendo `validacion-con-equipo.md`: **contexto mínimo → pedido primero
+1. **Filtra**: descarta lo que ya está en `fuentes-verdad/`; queda solo lo realmente abierto.
+2. Por cada duda, define **qué falta decidir** y **quién** puede decidirlo (rol/persona).
+3. Elige el **camino**: tracker (debe quedar registro) o mensaje directo (respuesta rápida).
+   Deja escrito el motivo.
+4. Redacta la consulta siguiendo `validacion-con-equipo.md`: **contexto mínimo → pedido primero
    → detalle/evidencia → opciones si ayudan**.
-5. Preparad el **mensaje listo** (o el texto para el tracker) y qué **desbloquea** cada respuesta.
-6. **No lo envíes/publices** salvo que el humano lo confirme.
+5. Prepara el **mensaje listo** (o el texto para el tracker) y qué **desbloquea** cada respuesta.
+6. **No lo envíes ni publiques** salvo que el humano lo confirme.
 
 ## Preguntas guía
 - ¿Esta duda cambia un resultado esperado o solo es cosmética?
