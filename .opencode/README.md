@@ -2,7 +2,7 @@
 
 Si usás **OpenCode**, cada skill queda disponible como comando:
 
-`/entender` · `/auditar` · `/estimacion` · `/generar-casos` · `/consistencia` · `/ambientar` ·
+`/entender` · `/auditar` · `/estimacion` · `/generar-casos` · `/consistencia` · `/instalar-qa` · `/ambientar` ·
 `/preparar-ejecucion` · `/ejecutar-casos` · `/resumen-ejecucion` · `/bug` · `/post-produccion` · `/manual-funcional`
 
 Cada comando solo le dice a la IA que siga la skill correspondiente de `skills/`, usando `fuentes-verdad/`.
