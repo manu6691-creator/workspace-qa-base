@@ -15,7 +15,7 @@ Verificar que un cambio ya desplegado en **producción** funciona y no rompió l
 
 ## Pasos
 1. Confirma que el despliegue terminó y qué cambió.
-2. Ejecuta un **smoke test** de lo crítico: lo mínimo que demuestra que sigue vivo.
+2. Ejecuta un **smoke test** de lo crítico: lo mínimo que demuestra que sigue vivo, incluyendo lo que **ya existía** alrededor del cambio (`referencias/impacto-y-regresion.md`).
 3. Valida las **integraciones dependientes** del cambio.
 4. Observa métricas/errores durante una ventana breve.
 5. Registra evidencia y emite **veredicto**: OK / con observaciones / rollback.
