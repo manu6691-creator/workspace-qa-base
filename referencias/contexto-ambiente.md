@@ -13,11 +13,11 @@ Un archivo por requerimiento, en `trabajo/`, con lo mínimo para ubicar la prueb
 - **Datos/roles**: con qué empresa/cliente/usuario se probó, si aplica.
 - **Historial**: qué se instaló/desplegó y cuándo (para no perder de vista cambios de versión).
 
-Sin esto, un resultado pierde valor: no sabés si "pasó" en la versión correcta.
+Sin esto, un resultado pierde valor: no sabes si "pasó" en la versión correcta.
 
 ## Formato sugerido
 
-Nombre del archivo: `trabajo/contexto-ambiente.<REQ>.md` (o `.json` si preferís un formato
+Nombre del archivo: `trabajo/contexto-ambiente.<REQ>.md` (o `.json` si prefieres un formato
 estructurado). Contenido mínimo:
 
 ```jsonc
@@ -32,12 +32,12 @@ estructurado). Contenido mínimo:
 }
 ```
 
-No todos los campos aplican siempre: dejá vacío lo que no uses. Lo importante es no inventar
+No todos los campos aplican siempre: deja vacío lo que no uses. Lo importante es no inventar
 versiones ni ambientes.
 
 ## Regla del "Dónde"
 
-Al pie de cada bitácora o resumen (ejecución, bug, resumen) agregá **una línea**:
+Al pie de cada bitácora o resumen (ejecución, bug, resumen) agrega **una línea**:
 
 `Dónde: <ambiente> · versión <build/commit> · <fecha>`
 
@@ -46,6 +46,6 @@ Así, en cualquier documento, la prueba queda ubicada en el tiempo y en el entor
 ## Reglas
 
 - Este archivo es la **única fuente** del contexto de ambiente: no lo repitas desincronizado
-  en cada documento; referencialo y poné la línea "Dónde".
-- Si el ambiente cambió (nueva versión), **agregá** una entrada al historial; no borres la anterior.
-- Nunca escribas credenciales acá: solo referencias (ver `accesos.md`).
+  en cada documento; referéncialo y pon la línea "Dónde".
+- Si el ambiente cambió (nueva versión), **agrega** una entrada al historial; no borres la anterior.
+- Nunca escribas credenciales aquí: solo referencias (ver `accesos.md`).
