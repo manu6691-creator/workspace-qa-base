@@ -29,6 +29,10 @@ Ajustá `fuentes-verdad/convenciones.md` a tu equipo: cómo nombrás estados, cu
 Las skills son genéricas. Si tu equipo dice "historia" en vez de "requerimiento", o "defecto" en
 vez de "bug", cambiá las palabras en `skills/` para que se sientan propias.
 
+Las **referencias** de `referencias/` son reglas de trabajo (diseño de casos, impacto/regresión,
+validación, contexto de ambiente, aprendizajes). Podés ajustar su tono igual que las skills, pero
+no son fuentes de verdad del producto.
+
 ## 5. (Opcional) Activar comandos de OpenCode
 
 Si usás OpenCode, en `.opencode/command/` cada skill queda como comando (`/entender`, `/bug`, ...).
@@ -38,12 +42,13 @@ Si usás otra herramienta, borrá esa carpeta: la base funciona igual.
 
 1. `/entender` un requerimiento (o la doc funcional).
 2. `/auditar` para detectar huecos.
-3. `/generar-casos` desde los criterios de aceptación.
-4. La primera vez, `/instalar-qa`; después `/ambientar` y `/preparar-ejecucion`.
-5. Ejecutá los casos con `/ejecutar-casos` (Playwright para flujos web) y luego `/resumen-ejecucion`.
-6. Por cada fallo, `/bug`.
-7. Si se despliega, `/post-produccion`.
-8. Al cerrar, `/manual-funcional` para actualizar la documentación.
+3. Si quedan dudas que bloquean, `/consultar-dudas`.
+4. `/generar-casos` desde los criterios de aceptación.
+5. La primera vez, `/instalar-qa`; después `/ambientar` y `/preparar-ejecucion`.
+6. Ejecutá los casos con `/ejecutar-casos` (Playwright para flujos web) y luego `/resumen-ejecucion`.
+7. Por cada fallo, `/bug`.
+8. Si se despliega, `/post-produccion`.
+9. Al cerrar, `/manual-funcional` para actualizar la documentación.
 
 ## Reglas de oro
 
