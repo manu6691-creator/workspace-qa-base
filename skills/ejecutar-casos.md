@@ -29,6 +29,7 @@ Ejecutar los casos de prueba **leyendo cada caso y accionando el navegador con l
 ## Salida
 - Tabla de resultados: `Caso | Estado | Evidencia | Nota`.
 - Fallos listos para `bug`.
+- Línea `Dónde: <ambiente> · versión <build/commit> · <fecha>` (`referencias/contexto-ambiente.md`).
 
 ## Modo alternativo (regresión)
 Para flujos que se repiten, dejá un test en `playwright/tests/` y corré `npx playwright test`. Registrá igual el resultado en el caso.
