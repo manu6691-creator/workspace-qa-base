@@ -2,6 +2,19 @@
 
 Esqueleto base para que un **QA** pruebe distintos tipos de cosas con ayuda de **IA local**. No está atado a una aplicación, herramienta ni empresa: cada QA lo personaliza.
 
+## Para quién es esto
+
+Pensado para **QAs que todavía no se animaron al mundo de la IA** porque no pueden pagar una
+licencia de herramientas como Claude Code. Con esta base, corriendo **100% local y gratis**,
+puedes:
+
+- Aprender el flujo profesional de QA asistido por IA (entender, diseñar, ejecutar, documentar).
+- Probar aplicaciones reales con un navegador automatizado.
+- Usarlo como apoyo para **freelance con empresas pequeñas**, sin costos de licencia.
+
+La idea no es competir con los modelos pagados, sino **bajar la barrera de entrada** y que
+entiendas este mundo. Cuando lo domines, pasar a una herramienta paga es solo cambiar el motor.
+
 ## Principios
 
 - **Pocas skills, genéricas.** Lo importante son las acciones, no las integraciones con una herramienta concreta.
@@ -99,3 +112,13 @@ Opcional: `dominios/` guarda contexto por área/módulo si tu producto es grande
 ## Personalización
 
 Cada QA agrega su dominio en `fuentes-verdad/` y ajusta el detalle de las skills. La base **no** contiene datos de ninguna empresa.
+
+## Agradecimientos
+
+- A **Dmitry Shyshkin** por [Practice Test Automation](https://practicetestautomation.com/), cuyo
+  sitio público de práctica (incluido el login de prueba `student` / `Password123`) usamos para el
+  ejemplo de este repositorio.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
