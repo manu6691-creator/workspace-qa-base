@@ -18,6 +18,7 @@ Redactar un reporte de bug claro, reproducible y reutilizable.
 3. **Esperado vs. real** (con evidencia).
 4. **Severidad** y **prioridad** justificadas por impacto.
 5. **Entorno** (ambiente, rol, datos) y **frecuencia** (siempre/intermitente).
+6. Aclará si es **de lo nuevo** o **regresión de lo existente** (`referencias/impacto-y-regresion.md`), y agregá la línea `Dónde: <ambiente> · versión <build/commit>` (`referencias/contexto-ambiente.md`).
 
 ## Preguntas guía
 - ¿Se reproduce desde cero con estos pasos?
