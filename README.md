@@ -22,7 +22,8 @@ workspace-qa-base/
 │   ├── reglas-negocio.md · glosario.md · integraciones.md
 │   ├── convenciones.md       # severidades, prioridades, estados, IDs
 │   └── documentacion-funcional/   # manuales/specs = fuente de verdad
-├── skills/                   # 13 acciones genéricas
+├── referencias/              # reglas de trabajo transversales
+├── skills/                   # 14 acciones genéricas
 ├── plantillas/               # 7 formatos reutilizables
 ├── playwright/               # (opcional) ejecución web automatizada
 ├── .opencode/                # (opcional) comandos para IA local
@@ -51,6 +52,7 @@ workspace-qa-base/
 |---|---|
 | `entender` | Comprender requerimiento + contexto |
 | `auditar` | Detectar huecos e inconsistencias en un requerimiento o caso |
+| `consultar-dudas` | Convertir dudas abiertas en consultas claras para el equipo |
 | `estimacion` | Estimar esfuerzo de prueba con rangos y supuestos |
 | `generar-casos` | Derivar casos de prueba desde criterios de aceptación |
 | `consistencia` | Verificar coherencia entre requerimiento, casos, datos y resultados |
@@ -62,6 +64,18 @@ workspace-qa-base/
 | `bug` | Redactar un reporte de bug reutilizable |
 | `post-produccion` | Verificar un despliegue en producción sin romper lo crítico |
 | `manual-funcional` | Documentar cómo funciona una funcionalidad (fuente de verdad) |
+
+## Referencias de trabajo
+
+Reglas transversales (tool‑agnósticas) que complementan las skills. No son fuentes de verdad del producto: son **cómo trabajar mejor**.
+
+| Referencia | Para qué |
+|---|---|
+| `diseno-de-casos` | Elegir valores y límites (el defecto vive en el borde) |
+| `impacto-y-regresion` | Qué ya existía, piezas compartidas y línea base antes/después |
+| `validacion-con-equipo` | Cómo plantear dudas y elegir canal |
+| `contexto-ambiente` | Dónde/versión por requerimiento y línea "Dónde" |
+| `aprendizajes` | Registrar y reutilizar lo aprendido |
 
 ## Plantillas incluidas
 
