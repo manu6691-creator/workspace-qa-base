@@ -14,9 +14,9 @@ Comprender qué hay que probar a partir de un requerimiento y del contexto del p
 ## Pasos
 1. Lee el requerimiento y las fuentes de verdad relevantes.
 2. Resume en 5 líneas **qué hace** y **para quién**.
-3. Lista el **alcance** y lo que queda **fuera de alcance**.
+3. Lista el **alcance** y lo que queda **fuera de alcance**, incluyendo **qué ya existía** y qué **piezas compartidas** toca el cambio (`referencias/impacto-y-regresion.md`).
 4. Identifica **reglas de negocio** involucradas (con su ID si existe).
-5. Marca **supuestos** y **dudas** que bloqueen la prueba.
+5. Marca **supuestos** y **dudas** que bloqueen la prueba; pasalas a `consultar-dudas` en vez de resolverlas por tu cuenta.
 
 ## Preguntas guía
 - ¿Qué comportamiento cambia para el usuario?
