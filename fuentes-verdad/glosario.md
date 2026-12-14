@@ -4,4 +4,4 @@
 |---|---|
 | TODO | TODO |
 
-> Si un término es ambiguo para el negocio, anotalo acá: evita malentendidos al generar casos.
+> Si un término es ambiguo para el negocio, anótalo aquí: evita malentendidos al generar casos.
