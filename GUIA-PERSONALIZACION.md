@@ -1,0 +1,52 @@
+# Guía de personalización
+
+Esta base viene **vacía a propósito**. Seguí estos pasos para dejarla lista para tu equipo. No hace falta ser técnico.
+
+## 1. Completar las fuentes de verdad
+
+| Archivo | Qué poner |
+|---|---|
+| `fuentes-verdad/producto.md` | Qué es el sistema y para quién |
+| `fuentes-verdad/ambientes.md` | Entornos disponibles y cómo se accede |
+| `fuentes-verdad/accesos.md` | Roles y **dónde** se obtienen (nunca contraseñas) |
+| `fuentes-verdad/reglas-negocio.md` | Reglas que hay que validar (idealmente con ID) |
+| `fuentes-verdad/glosario.md` | Términos del dominio que generan dudas |
+| `fuentes-verdad/integraciones.md` | Sistemas conectados y sus riesgos |
+| `fuentes-verdad/convenciones.md` | Severidades, prioridades, estados e IDs |
+
+## 2. Sumar documentación funcional
+
+Copiá manuales, especificaciones, criterios de aceptación o requerimientos en
+`fuentes-verdad/documentacion-funcional/` (mejor en `.md`). La IA los trata como verdad.
+
+## 3. Definir convenciones
+
+Ajustá `fuentes-verdad/convenciones.md` a tu equipo: cómo nombrás estados, cuándo algo es
+"bloqueante" y cómo numerás casos, bugs y requerimientos. Sin esto, cada salida usa criterios distintos.
+
+## 4. Adaptar las skills a tu vocabulario
+
+Las skills son genéricas. Si tu equipo dice "historia" en vez de "requerimiento", o "defecto" en
+vez de "bug", cambiá las palabras en `skills/` para que se sientan propias.
+
+## 5. (Opcional) Activar comandos de OpenCode
+
+Si usás OpenCode, en `.opencode/command/` cada skill queda como comando (`/entender`, `/bug`, ...).
+Si usás otra herramienta, borrá esa carpeta: la base funciona igual.
+
+## 6. Primer ciclo de ejemplo
+
+1. `/entender` un requerimiento (o la doc funcional).
+2. `/auditar` para detectar huecos.
+3. `/generar-casos` desde los criterios de aceptación.
+4. `/ambientar` y `/preparar-ejecucion`.
+5. Ejecutá los casos con `/ejecutar-casos` (Playwright para flujos web) y luego `/resumen-ejecucion`.
+6. Por cada fallo, `/bug`.
+7. Si se despliega, `/post-produccion`.
+8. Al cerrar, `/manual-funcional` para actualizar la documentación.
+
+## Reglas de oro
+
+- **Nada de secretos** en el repo: en `accesos.md` solo referencias.
+- **Nada de datos reales de producción** versionados.
+- Si falta información, la IA debe **marcar supuestos**, no inventar.
