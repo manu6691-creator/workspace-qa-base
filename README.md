@@ -123,6 +123,9 @@ Cada QA agrega su dominio en `fuentes-verdad/` y ajusta el detalle de las skills
 - A **Dmitry Shyshkin** por [Practice Test Automation](https://practicetestautomation.com/), cuyo
   sitio público de práctica (incluido el login de prueba `student` / `Password123`) usamos para el
   ejemplo de este repositorio.
+- Practice Test Automation es un sitio de terceros y conserva sus propios derechos de autor
+  ("All rights reserved"). Aquí solo se enlaza como sitio público de práctica y no se redistribuye
+  su contenido. La licencia MIT de este repositorio cubre únicamente sus propios archivos.
 
 ## Licencia
 
