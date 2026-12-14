@@ -113,6 +113,11 @@ Opcional: `dominios/` guarda contexto por área/módulo si tu producto es grande
 
 Cada QA agrega su dominio en `fuentes-verdad/` y ajusta el detalle de las skills. La base **no** contiene datos de ninguna empresa.
 
+## Contribuir
+
+¿Tienes una idea, una mejora o encontraste un error? Lee `CONTRIBUTING.md` y abre un issue
+(usando las plantillas) o un pull request. Las contribuciones se publican bajo MIT.
+
 ## Agradecimientos
 
 - A **Dmitry Shyshkin** por [Practice Test Automation](https://practicetestautomation.com/), cuyo
