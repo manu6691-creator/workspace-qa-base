@@ -18,7 +18,7 @@ Consolidar los resultados de una ronda y comunicar el estado con claridad.
 3. Agrupa fallos por severidad y por módulo, separando **lo nuevo** de **regresión** (`referencias/impacto-y-regresion.md`).
 4. Vincula cada fallo a su **bug** (si existe) y a su **caso**.
 5. Redacta conclusiones y recomendaciones (¿apto para avanzar?).
-6. Agregá la línea `Dónde: <ambiente> · versión <build/commit> · <fecha>` (`referencias/contexto-ambiente.md`).
+6. Agrega la línea `Dónde: <ambiente> · versión <build/commit> · <fecha>` (`referencias/contexto-ambiente.md`).
 
 ## Preguntas guía
 - ¿Qué quedó sin ejecutar y por qué?
