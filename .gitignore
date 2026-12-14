@@ -1,0 +1,3 @@
+# Resultados de trabajo del QA (no versionar contenido)
+trabajo/**/*
+!trabajo/**/.gitkeep
