@@ -15,6 +15,7 @@ Esqueleto base para que un **QA** pruebe distintos tipos de cosas con ayuda de *
 ```
 workspace-qa-base/
 ├── AGENTS.md                 # rol y reglas de la IA local
+├── INSTALACION-WINDOWS.md    # paso a paso: Ollama, Qwen, Orca, MCP, Playwright
 ├── GUIA-PERSONALIZACION.md   # cómo dejar la base lista para tu equipo
 ├── opencode.json             # MCP de Playwright (navegador)
 ├── fuentes-verdad/           # plantillas VACÍAS (se personalizan)
@@ -33,12 +34,15 @@ workspace-qa-base/
 
 ## Cómo empezar
 
+> **¿Partes de cero en Windows?** Sigue primero `INSTALACION-WINDOWS.md`: instala Node.js, Ollama,
+> los dos modelos Qwen (texto y visión), Orca, Playwright y el MCP, y hace una prueba real.
+
 1. **Leer** `GUIA-PERSONALIZACION.md`.
 2. **Personalizar fuentes de verdad.** Completa `fuentes-verdad/*.md` y/o copia tu documentación funcional en `fuentes-verdad/documentacion-funcional/`.
 3. **Elegir una skill** de `skills/` según lo que necesites hacer.
 4. **Trabajar.** Pídele a la IA que ejecute la skill; guarda resultados en `trabajo/` con las plantillas.
 
-> Si usás OpenCode, cada skill también es un comando: `/entender`, `/auditar`, `/bug`, etc. (ver `.opencode/`). Es opcional.
+> Si usas OpenCode, cada skill también es un comando: `/entender`, `/auditar`, `/bug`, etc. (ver `.opencode/`). Es opcional.
 
 ### Ejecución con Playwright MCP
 
