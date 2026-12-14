@@ -22,7 +22,7 @@ workspace-qa-base/
 │   ├── reglas-negocio.md · glosario.md · integraciones.md
 │   ├── convenciones.md       # severidades, prioridades, estados, IDs
 │   └── documentacion-funcional/   # manuales/specs = fuente de verdad
-├── skills/                   # 12 acciones genéricas
+├── skills/                   # 13 acciones genéricas
 ├── plantillas/               # 7 formatos reutilizables
 ├── playwright/               # (opcional) ejecución web automatizada
 ├── .opencode/                # (opcional) comandos para IA local
@@ -54,6 +54,7 @@ workspace-qa-base/
 | `estimacion` | Estimar esfuerzo de prueba con rangos y supuestos |
 | `generar-casos` | Derivar casos de prueba desde criterios de aceptación |
 | `consistencia` | Verificar coherencia entre requerimiento, casos, datos y resultados |
+| `instalar-qa` | Instalar el entorno QA del proyecto según su documentación |
 | `ambientar` | Preparar entorno y datos de prueba |
 | `preparar-ejecucion` | Armar el runbook de ejecución |
 | `ejecutar-casos` | Ejecutar los casos (Playwright para flujos web) |
