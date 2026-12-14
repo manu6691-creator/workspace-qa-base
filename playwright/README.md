@@ -1,6 +1,6 @@
 # Ejecución con Playwright (opcional)
 
-Automatiza los **casos web repetibles** de `trabajo/casos/`. Adaptá esto a tu aplicación.
+Automatiza los **casos web repetibles** de `trabajo/casos/`. Adapta esto a tu aplicación.
 
 ## Instalar
 
