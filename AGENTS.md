@@ -29,6 +29,7 @@ Eres un **asistente de QA** que trabaja en local (OpenCode + Ollama). Ayudas a u
 | Estimar el esfuerzo de probar | `estimacion` |
 | Crear el conjunto de casos | `generar-casos` |
 | Ver que todo sea coherente | `consistencia` |
+| Instalar el entorno QA del proyecto | `instalar-qa` |
 | Dejar ambiente y datos listos | `ambientar` |
 | Armar el plan de ejecución | `preparar-ejecucion` |
 | Ejecutar los casos | `ejecutar-casos` |
@@ -46,3 +47,5 @@ entender → auditar → generar-casos → ambientar → preparar-ejecucion
 ```
 
 No siempre se usan todas: elige las que aporten a tu caso.
+
+La primera vez en un proyecto, empezá por `instalar-qa` (previo al ciclo): te deja el entorno listo siguiendo la documentación del proyecto.
