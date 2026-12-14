@@ -16,6 +16,29 @@ ejecutar y documentar.
 - El **MCP de Playwright** para que el agente maneje un navegador (abrir, hacer clic, capturas).
 - El **workspace de QA** (`workspace-qa-base`) con skills, plantillas y referencias listas.
 
+## Cómo encaja todo (arquitectura)
+
+```text
+   Tú (QA)
+      │  conversas y pides tareas
+      ▼
+ ┌─────────────────────────────┐
+ │  Agente (Orca / OpenCode)    │  lee tus archivos y decide qué herramienta usar
+ └─────────────┬───────────────┘
+               │
+     ┌─────────┼───────────────────────────┬───────────────────────────────┐
+     ▼         ▼                           ▼                               ▼
+ Modelos    MCP de Playwright        Workspace de archivos         (Opcional) Python
+ (Ollama)         │                  skills/ plantillas/          para scripts de imagen
+   • texto        │                  fuentes-verdad/ trabajo/
+   • visión       ▼
+             Navegador (Chromium)  ◄── abre, hace clic, escribe, capturas
+```
+
+En palabras simples: **tú le hablas al agente**; el agente piensa con los **modelos locales**,
+usa el **MCP de Playwright** para manejar el **navegador**, y lee/escribe en tu **workspace**.
+Nada de eso sale de tu PC.
+
 ## Requisitos
 
 ### Hardware (mínimos sugeridos)
@@ -339,3 +362,22 @@ barrera de pago. Cuando lo domines, escalar a una herramienta paga es solo cambi
 - Empieza por flujos críticos y pocos casos; crece cuando el flujo te resulte natural.
 - Guarda cada resultado en `trabajo/` para tener trazabilidad.
 - Si la IA no sabe algo, debe **marcarlo como supuesto** o preguntar: no inventar.
+
+## Capturas sugeridas (opcional)
+
+Esta guía funciona sin imágenes, pero si la vas a compartir con alguien que empieza de cero,
+estas capturas ayudan mucho. Guárdalas en `docs/img/` y enlázalas junto al paso indicado.
+
+| Momento | Qué capturar | Archivo sugerido |
+|---|---|---|
+| Paso 1 | Ventana de PowerShell con `node -v` y `npm -v` | `docs/img/01-node.png` |
+| Paso 2 | `ollama --version` respondiendo | `docs/img/02-ollama.png` |
+| Paso 3 | `ollama list` con los dos modelos Qwen | `docs/img/03-modelos.png` |
+| Paso 4 | `npx -y @playwright/mcp@latest --version` | `docs/img/04-mcp-version.png` |
+| Paso 5 | Orca abierto mostrando el modelo elegido | `docs/img/05-orca.png` |
+| Paso 6 | Pantalla de configuración de MCP en Orca | `docs/img/06-mcp-config.png` |
+| Paso 8 | Agente respondiendo con el título de `example.com` | `docs/img/07-primera-prueba.png` |
+| Paso 8 | Resultado `3 passed` en la terminal | `docs/img/08-3-passed.png` |
+
+> Consejo: recorta solo la zona relevante (la terminal o el panel), sin datos personales ni
+> credenciales visibles.
