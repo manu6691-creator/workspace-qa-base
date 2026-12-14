@@ -1,6 +1,6 @@
 # Referencia: impacto y regresión
 
-Todo cambio puede romper **lo que ya funcionaba**. Antes de probar algo nuevo, pensá qué
+Todo cambio puede romper **lo que ya funcionaba**. Antes de probar algo nuevo, piensa qué
 existía antes, qué comparte piezas con el cambio y cómo demostrar que no se rompió.
 La usan `entender`, `auditar`, `estimacion`, `generar-casos`, `preparar-ejecucion`,
 `ejecutar-casos`, `bug` y `resumen-ejecucion`.
@@ -8,14 +8,14 @@ La usan `entender`, `auditar`, `estimacion`, `generar-casos`, `preparar-ejecucio
 ## Cuándo aplica
 
 Siempre que un requerimiento **crea algo nuevo** o **modifica algo que ya está en producción**.
-Si no aplica (ej. algo totalmente aislado y nuevo sin puntos de contacto), **dejalo escrito
+Si no aplica (ej. algo totalmente aislado y nuevo sin puntos de contacto), **déjalo escrito
 con el motivo**: nunca lo omitas en silencio.
 
 ## Los dos frentes
 
 ### 1. Lo que ya existía en la misma funcionalidad
 
-Pensá en lo que **antes del cambio** ya hacía la misma pantalla/flujo:
+Piensa en lo que **antes del cambio** ya hacía la misma pantalla/flujo:
 
 | Aspecto | Pregunta |
 |---|---|
@@ -33,21 +33,21 @@ verse afectada aunque "no sea parte del requerimiento".
 
 ## Línea base (antes / después)
 
-Cuando puedas, **capturá el estado actual antes del cambio** para comparar:
+Cuando puedas, **captura el estado actual antes del cambio** para comparar:
 
 - Un reporte, un listado o una exportación "antes".
 - El valor de un cálculo clave "antes".
 - Una captura de la pantalla que no debería cambiar.
 
-Después del cambio, comparás contra esa base. Esto convierte "creo que no se rompió" en
+Después del cambio, comparas contra esa base. Esto convierte "creo que no se rompió" en
 "lo demuestro".
 
 ## Cómo reflejarlo en los casos
 
-1. En `entender`/`auditar`: listá **qué ya existía** y qué **piezas compartidas** toca el cambio.
-2. En `generar-casos`: sumá casos de **no regresión** para esos puntos (no solo el camino nuevo).
-3. En `preparar-ejecucion`: poné la regresión según **riesgo** (lo crítico primero).
-4. En `resumen-ejecucion` y `bug`: aclará si un fallo es **de lo nuevo** o **regresión de lo existente**.
+1. En `entender`/`auditar`: lista **qué ya existía** y qué **piezas compartidas** toca el cambio.
+2. En `generar-casos`: suma casos de **no regresión** para esos puntos (no solo el camino nuevo).
+3. En `preparar-ejecucion`: pon la regresión según **riesgo** (lo crítico primero).
+4. En `resumen-ejecucion` y `bug`: aclara si un fallo es **de lo nuevo** o **regresión de lo existente**.
 
 ## Salida esperada
 
