@@ -1,0 +1,12 @@
+# Comandos para OpenCode (opcional)
+
+Si usás **OpenCode**, cada skill queda disponible como comando:
+
+`/entender` · `/auditar` · `/estimacion` · `/generar-casos` · `/consistencia` · `/ambientar` ·
+`/preparar-ejecucion` · `/ejecutar-casos` · `/resumen-ejecucion` · `/bug` · `/post-produccion` · `/manual-funcional`
+
+Cada comando solo le dice a la IA que siga la skill correspondiente de `skills/`, usando `fuentes-verdad/`.
+
+## Si no usás OpenCode
+
+Borrá esta carpeta. La base funciona igual con `AGENTS.md` + `skills/` y cualquier asistente de IA local.
