@@ -1,6 +1,6 @@
 # Convenciones
 
-> Definiciones para que casos, bugs y resúmenes se lean igual en todo el equipo. Personalizá a gusto.
+> Definiciones para que casos, bugs y resúmenes se lean igual en todo el equipo. Personaliza a gusto.
 
 ## Estados de un caso
 
