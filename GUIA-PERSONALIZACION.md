@@ -1,6 +1,6 @@
 # Guía de personalización
 
-Esta base viene **vacía a propósito**. Seguí estos pasos para dejarla lista para tu equipo. No hace falta ser técnico.
+Esta base viene **vacía a propósito**. Sigue estos pasos para dejarla lista para tu equipo. No hace falta ser técnico.
 
 ## 1. Completar las fuentes de verdad
 
@@ -16,7 +16,7 @@ Esta base viene **vacía a propósito**. Seguí estos pasos para dejarla lista p
 
 ## 2. Sumar documentación funcional
 
-Copiá manuales, especificaciones, criterios de aceptación o requerimientos en
+Copia manuales, especificaciones, criterios de aceptación o requerimientos en
 `fuentes-verdad/documentacion-funcional/` (mejor en `.md`). La IA los trata como verdad.
 
 ## 3. Definir convenciones
@@ -30,13 +30,16 @@ Las skills son genéricas. Si tu equipo dice "historia" en vez de "requerimiento
 vez de "bug", cambiá las palabras en `skills/` para que se sientan propias.
 
 Las **referencias** de `referencias/` son reglas de trabajo (diseño de casos, impacto/regresión,
-validación, contexto de ambiente, aprendizajes). Podés ajustar su tono igual que las skills, pero
+validación, contexto de ambiente, aprendizajes). Puedes ajustar su tono igual que las skills, pero
 no son fuentes de verdad del producto.
+
+Si tu producto tiene **varias áreas o módulos**, puedes usar `dominios/` (opcional): un archivo
+por área con su contexto particular. Si es pequeño, no lo uses.
 
 ## 5. (Opcional) Activar comandos de OpenCode
 
 Si usás OpenCode, en `.opencode/command/` cada skill queda como comando (`/entender`, `/bug`, ...).
-Si usás otra herramienta, borrá esa carpeta: la base funciona igual.
+Si usas otra herramienta, borra esa carpeta: la base funciona igual.
 
 ## 6. Primer ciclo de ejemplo
 
