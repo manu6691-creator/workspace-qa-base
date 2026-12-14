@@ -17,7 +17,7 @@ Verificar que requerimiento, casos, datos y resultados **digan lo mismo** y no s
 3. Revisa que los **datos** usados cumplan las precondiciones.
 4. Detecta contradicciones entre documentos (requerimiento vs. doc funcional vs. casos).
 5. Lista inconsistencias con su impacto.
-6. Verificá que los valores límite estén cubiertos (`referencias/diseno-de-casos.md`).
+6. Verifica que los valores límite estén cubiertos (`referencias/diseno-de-casos.md`).
 
 ## Preguntas guía
 - ¿Cada caso tiene un criterio que lo respalde?
