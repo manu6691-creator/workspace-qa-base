@@ -16,7 +16,7 @@ Estimar el esfuerzo de QA para un requerimiento o conjunto de casos, de forma tr
 ## Pasos
 1. Si el alcance no está claro, primero usá `auditar`.
 2. Descompone el trabajo en actividades: entendimiento, diseño de casos, preparación de datos/ambiente, ejecución, regresión, documentación/reporte.
-3. Para cada actividad, estima un rango: **optimista / probable / pesimista**.
+3. Para cada actividad, estima un rango: **optimista / probable / pesimista**. Para el esfuerzo de **regresión**, apóyate en `referencias/impacto-y-regresion.md`.
 4. Suma el total probable y agrega un **margen** según riesgo (integraciones, datos, ambiente).
 5. Separa **esfuerzo** (horas-persona de QA) de **duración** (días calendario).
 6. Anota supuestos y qué podría cambiar la estimación.
