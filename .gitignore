@@ -1,3 +1,18 @@
+# Dependencias y salidas de herramientas (no versionar)
+node_modules/
+playwright/node_modules/
+playwright/test-results/
+playwright/playwright-report/
+*.log
+
+# Variables de entorno / secretos
+.env
+.env.*
+
 # Resultados de trabajo del QA (no versionar contenido)
 trabajo/**/*
 !trabajo/**/.gitkeep
+
+# Sistema
+.DS_Store
+Thumbs.db
