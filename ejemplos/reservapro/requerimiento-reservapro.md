@@ -1,17 +1,20 @@
-# Requerimiento Funcional: ReservaPro
+# Requerimiento Funcional: ReservaPro (Supabase Auth & Roles)
 
 ## 1. Descripción General
-ReservaPro es una plataforma web para la gestión de reservas de alojamiento, cálculo automático de tarifas por noches y tipos de habitación, subida de comprobantes de pago y panel de administración para validación (aprobación/rechazo).
+ReservaPro es una plataforma web para la gestión de reservas de alojamiento, cálculo dinámico de tarifas, subida de comprobantes de pago y control de acceso basado en roles con **Supabase Auth**.
 
-## 2. Reglas de Negocio
-- **Tipos de Habitación y Tarifas por Noche:**
-  - Habitación Standard: $100 / noche
-  - Habitación Doble: $150 / noche
-  - Suite Deluxe: $250 / noche
-  - Experiencia VIP: $350 / noche
-- **Cálculo Automático:** El sistema calcula el número de noches entre `Fecha Desde` (Check-in) y `Fecha Hasta` (Check-out) multiplicándolo por la tarifa de la habitación seleccionada.
-- **Validación de Fechas:** La `Fecha Hasta` debe ser posterior a la `Fecha Desde`. El sistema impide reservas con fechas inválidas o en el pasado.
-- **Campos Obligatorios:** Nombre Completo, Correo Electrónico, Habitación, Fecha Desde, Fecha Hasta.
-- **Campo Opcional:** Comentarios adicionales (dietas, alergias, hora de llegada).
-- **Flujo de Pago y Comprobante:** Al crear la reserva, el estado inicial es *"En Revisión"*. El usuario o cliente puede adjuntar/actualizar comprobantes de pago (imágenes o PDF).
-- **Panel de Administración:** Permite al administrador visualizar el listado de reservas, abrir el comprobante en un modal ("Ver Ticket"), y cambiar el estado de la reserva mediante los botones "Aprobar Pago" o "Rechazar Pago".
+## 2. Reglas de Negocio y Nuevas Funcionalidades
+- **Autenticación y Roles:** 
+  - Sistema de login seguro con Supabase Auth.
+  - Control de acceso por roles: `admin` vs `client`.
+  - Botones de **Ingreso Rápido Demo** (Admin, Cliente 1, Cliente 2, Cliente 3) para evaluación rápida.
+- **Aislamiento de Datos:** 
+  - Un usuario con rol `client` solo visualiza, gestiona y administra sus propias reservas.
+  - El usuario con rol `admin` visualiza todas las reservas del sistema en el Panel Admin y puede aprobar o rechazar pagos.
+- **Cálculo Dinámico del Monto Total:**
+  - `monto_total = tarifa_por_noche × cantidad_de_noches × cantidad_de_personas`
+  - Tarifas: Standard ($100), Doble ($150), Suite Deluxe ($250), Experiencia VIP ($350).
+- **Campos de Reserva:**
+  - Nombre Completo, Correo Electrónico, Servicio/Habitación, Fecha Desde (Check-in), Fecha Hasta (Check-out), Cantidad de Huéspedes / Personas, Comentarios adicionales (Opcional).
+- **Flujo de Pago y Comprobante:**
+  - Subida de comprobante de pago (imagen o PDF), pasando la reserva a estado "En Revisión".
